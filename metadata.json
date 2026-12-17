@@ -1,0 +1,6 @@
+{
+  "name": "Exile Survivors",
+  "description": "Dark fantasy Diablo-style Survivors ARPG featuring Path of Exile 1 passive skill tree, gothic audio-visuals, and Android touch-first PWA gameplay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
